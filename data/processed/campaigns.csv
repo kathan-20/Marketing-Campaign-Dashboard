@@ -1,0 +1,16 @@
+campaign_id,campaign_name,channel,objective,start_date,end_date,total_budget,status
+1,Google - Brand Keywords,Google Search,Conversion,2024-01-01,2024-06-30,8000,Ended
+2,Google - Competitor Keywords,Google Search,Conversion,2024-01-01,2024-06-30,6000,Ended
+3,Google - Product Keywords,Google Search,Consideration,2024-01-01,2024-06-30,5000,Ended
+4,Google Display - Remarketing,Google Display,Conversion,2024-01-01,2024-06-30,3000,Ended
+5,Google Display - Prospecting,Google Display,Awareness,2024-01-01,2024-06-30,4000,Ended
+6,Facebook - Awareness,Facebook,Awareness,2024-01-01,2024-06-30,5500,Ended
+7,Facebook - Retargeting,Facebook,Conversion,2024-01-01,2024-06-30,4000,Ended
+8,Instagram - Stories,Instagram,Awareness,2024-01-01,2024-06-30,3500,Ended
+9,Instagram - Feed,Instagram,Consideration,2024-01-01,2024-06-30,3000,Ended
+10,LinkedIn - B2B Sponsored,LinkedIn,Consideration,2024-01-01,2024-06-30,7000,Ended
+11,LinkedIn - Lead Gen Forms,LinkedIn,Conversion,2024-01-01,2024-06-30,5000,Ended
+12,Email - Newsletter,Email,Consideration,2024-01-01,2024-06-30,1000,Ended
+13,Email - Drip Campaign,Email,Conversion,2024-01-01,2024-06-30,800,Ended
+14,Email - Re-engagement,Email,Conversion,2024-01-01,2024-06-30,600,Ended
+15,SEO - Organic Traffic,Organic SEO,Awareness,2024-01-01,2024-06-30,0,Ended
